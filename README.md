@@ -4,6 +4,8 @@ Welcome to **Mission LAIKA**, a visual exploration of Linear Algebra through rea
 
 Some animations are accompanied by Python exercises run using Google Colab.
 
+This repository contains the code for case studies containing animations or Python exercises. A full catalog of all case studies can be found [here](https://prime-tu-delft.github.io/math-case-studies/main/MissionLAIKA/overview-MissionLAIKA.html#mission-laika).
+
 ---
 
 ## Current Case Studies
